@@ -14,137 +14,119 @@
 # Some Content May Also Be Under CC0 1.0
 # ============================================================
 #EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Sony Live",Sony SAB HD
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony PAL" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png" group-title="Sony Live",Sony PAL
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony WAH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png" group-title="Sony Live",Sony WAH
-https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony MAX" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Sony Live",Sony MAX
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Sony Live",Sony MAX HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony MAX 2" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png" group-title="Sony Live",Sony MAX 2
-https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png" group-title="Sony Live",Sony PIX HD
-https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="Sony Live",Sony BBC Earth HD
-https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony YAY !!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" group-title="Sony Live",Sony YAY !!
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Marathi !!" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png" group-title="Sony Live",Sony Marathi !!
-https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony AATH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_aath.png" group-title="Sony Live",Sony AATH
-https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sony Live",Sony Sports 1
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sony Live",Sony Sports 1 HD
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="Sony Live",Sony Sports 2
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 2 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_267.png" group-title="Sony Live",Sony Sports 2 HD
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="Sony Live",Sony Sports 3 Hindi
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_276.png" group-title="Sony Live",Sony Sports 3 Hindi HD
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="Sony Live",Sony Sports 4 Tamil
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 4 Telugu" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/39_277.png" group-title="Sony Live",Sony Sports 4 Telugu
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/SONY-SPORTS-TEN-4-KANNADA.png" group-title="Sony Live",Sony Sports 4 Kannada
-https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="Sony Live",Sony Sports 5
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
-https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1796326430~acl=/*~id=82478292585594992165209159063235~hmac=a3638dbb7f2d78378b086dae5ba160e83b1f9ff3019cbdebea30623419cde5b9
-#DATE:- 03-12-2026 14:44
+https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1796398576~acl=/*~id=95378285454592019323457282797295~hmac=ab234c312ad83580471b3e70ac09610e908ea7b84b011566c17e71d5d19c7745
+#DATE:- 04-12-2026 13:04
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="1090557876" tvg-name="DP World Tour" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" tvg-language="English" group-title="Golf",ENG | Nedbank Golf Challenge - Day 1 - 3 Dec 2026
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/Golf_Ned0312/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=ac0172a1c0474e62ac42b3e20331ece1-1796289262574
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" group-title="sonyliv-Golf", Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796348860~acl=/*~id=24969461449162716230656246442736~hmac=5e28ca74320c5ef122a9953173fddab727b54a32d813898533940d4b914d2acd
+#EXTINF:-1 tvg-id="1090557879" tvg-name="DP World Tour" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" tvg-language="English" group-title="Golf",ENG | Nedbank Golf Challenge - Day 2 - 4 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=e300d0c3b9d6bd4e7b9f5eeab7045e7d-1796369663250
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="sonyliv-Golf", Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796419118~acl=/*~id=65924434957116250325797129851870~hmac=25a3873a74a5cea5f0a1b96e541c2d106c04cf406562d75299ed42e0769b52b6
 
 cURL Error #:Could not resolve host: www.fancode.com
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 3 December 2026 at 7:29:36 pm
-#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Muscat Thunderers
-https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251065" tvg-name="Gulf Giants Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Gulf Giants Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251065_english_hls_1f3e3def5629412_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" tvg-language="English" group-title="Football",ENG | Kitchee Sc Vs Kuching City Fc
-https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4249048" tvg-name="Phnom Penh Crown Vs Gangwon Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249048_53057_PPC_GW_fc-web_1789025066240.jpg" tvg-language="English" group-title="Football",ENG | Phnom Penh Crown Vs Gangwon Fc
-https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" group-title="Cricket",Ias Invincibles Vs Muscat Thunderers
-https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251065" tvg-name="Gulf Giants Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-APP.jpg" group-title="Cricket",Gulf Giants Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251065_english_hls_1f3e3def5629412_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" group-title="Football",Kitchee Sc Vs Kuching City Fc
-https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4249048" tvg-name="Phnom Penh Crown Vs Gangwon Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249048_53057_PPC_GW_fc-web_1789025066240.jpg" group-title="Football",Phnom Penh Crown Vs Gangwon Fc
-https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/1080p.m3u8
-# Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-# Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 3 December 2026 at 7:29:36 pm
-#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Muscat Thunderers
-https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251065" tvg-name="Gulf Giants Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Gulf Giants Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251065_english_hls_1f3e3def5629412_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" tvg-language="English" group-title="Football",ENG | Kitchee Sc Vs Kuching City Fc
-https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4249048" tvg-name="Phnom Penh Crown Vs Gangwon Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249048_53057_PPC_GW_fc-web_1789025066240.jpg" tvg-language="English" group-title="Football",ENG | Phnom Penh Crown Vs Gangwon Fc
-https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" group-title="sonyliv-Golf", Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796350682~acl=/*~id=40542390492563557464488438587884~hmac=9271099d6a6641362774053aadd46b6a76f10cd675e0c2e3b2a3fab018bc651e
-
-#PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 PM 03-12-2026
-#TELEGRAM:https://t.me/livesportsplay
-#OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HRRTGVVN" tvg-name="International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9cd5ddee-c5c0-478c-ae6e-e6f6c0af4d08/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders
+#DATE:- Friday, 4 December 2026 at 2:49:38 pm
+#EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="139527" tvg-name="Practice 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Formula 1",[DRM] ENG | Practice 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1543886211c5b937ae3ab6d8b76d312f:9376e065f14fada72557838d5cbb7002
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"yKKzA6iwPgt2Qg6w5Omvbg","kid":"mvPTRDifTsGdvHQIzjwDyQ","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://in-mc-flive.fancode.com/mumbai/139527_english_dash_91090_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" group-title="Cricket",Thailand Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="139527" tvg-name="[DRM] ENG | Practice 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Formula 1",[DRM] ENG | Practice 1
+https://in-mc-flive.fancode.com/mumbai/139527_english_dash_91090_1drmta-di_h264/index.mpd
+# Written and Directed by ✨ D O C T O R - S T R A N G E ✨
+# Join us on Telegram: https://t.me/jitendraunatti_github
+#DATE:- Friday, 4 December 2026 at 2:49:38 pm
+#EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="139527" tvg-name="Practice 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Formula 1",[DRM] ENG | Practice 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"yKKzA6iwPgt2Qg6w5Omvbg","kid":"mvPTRDifTsGdvHQIzjwDyQ","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://in-mc-flive.fancode.com/mumbai/139527_english_dash_91090_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="sonyliv-Golf", Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796419118~acl=/*~id=65924434957116250325797129851870~hmac=25a3873a74a5cea5f0a1b96e541c2d106c04cf406562d75299ed42e0769b52b6
+
+#PLAYLIST:Willow Cricket Event Info
+#LAST_UPDATE:03:02 PM 04-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-#DATE:- 03-12-2026 19:45
+#DATE:- 04-12-2026 14:55
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
-#EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" tvg-language="English" group-title="Football",ENG | Kitchee Sc Vs Kuching City Fc
-https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="139527" tvg-name="Practice 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" tvg-language="English" group-title="Formula 1",ENG | Practice 1
+https://in-mc-flive.fancode.com/mumbai/139527_english_dash_91090_1drmta-di_h264/index.mpd|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4249048" tvg-name="Phnom Penh Crown Vs Gangwon Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249048_53057_PPC_GW_fc-web_1789025066240.jpg" tvg-language="English" group-title="Football",ENG | Phnom Penh Crown Vs Gangwon Fc
-https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251065" tvg-name="Gulf Giants Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-APP.jpg" tvg-language="English" group-title="Cricket",ENG | Gulf Giants Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251065_english_hls_1f3e3def5629412_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Ias Invincibles Vs Muscat Thunderers
-https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" tvg-language="English" group-title="Cricket",ENG | Thailand Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 404: Not Found
 404: Not Found
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 PM 03-12-2026
+#LAST_UPDATE:03:02 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HRRTGVVN" tvg-name="International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9cd5ddee-c5c0-478c-ae6e-e6f6c0af4d08/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",International League T20 2026 - 17th Match - Gulf Giants vs Abu Dhabi Knight Riders
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=1543886211c5b937ae3ab6d8b76d312f:9376e065f14fada72557838d5cbb7002
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/lcnbgry9or/out/v1/67867fd15e4c400db437613d14c39465/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
