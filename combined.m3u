@@ -59,23 +59,38 @@ https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=17965
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796543500~acl=/*~id=58695425456586626980339232068974~hmac=52c8e80d8e6bd5ec8f92f08a334d7e32fbe9898110c79a7a2a9ce1a615aa50e9
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
 https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1796543500~acl=/*~id=58695425456586626980339232068974~hmac=52c8e80d8e6bd5ec8f92f08a334d7e32fbe9898110c79a7a2a9ce1a615aa50e9
-#DATE:- 06-12-2026 03:24
+#DATE:- 06-12-2026 07:44
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
+# Join us on Telegram: https://t.me/jitendraunatti_github
+#EXTINF:-1 tvg-id="1090558030" tvg-name="DP World Tour" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg" tvg-language="English" group-title="Golf",ENG | Capital.com Australian Open - Day 4 - 6 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120301/Golf_Cap0612/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=2c7c365589e34d58901c8789b8ce9d8f-1796523263148
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg" group-title="sonyliv-Golf", Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796576702~acl=/*~id=74316706530006346491190169014510~hmac=3a01c9d820e1e40ddcda593030a5244571062ec8d3d0834fe97d363d23e6a396
+
 cURL Error #:Could not resolve host: www.fancode.com
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 6 December 2026 at 4:24:33 am
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Cricket",New South Wales Vs Western Australia
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/1080p.m3u8
+#DATE:- Sunday, 6 December 2026 at 10:14:30 am
+#EXTINF:-1 tvg-id="4251178" tvg-name="Nepal Vs Uganda" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Nepal Vs Uganda
+https://in-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251179" tvg-name="Namibia Vs Italy" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Namibia Vs Italy
+https://in-mc-vod.fancode.com/mumbai/4251179_english_hls_b2f97eedc983853_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251178" tvg-name="Nepal Vs Uganda" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-App.png" group-title="Cricket",Nepal Vs Uganda
+https://in-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251179" tvg-name="Namibia Vs Italy" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-App.png" group-title="Cricket",Namibia Vs Italy
+https://in-mc-vod.fancode.com/mumbai/4251179_english_hls_b2f97eedc983853_1ta-di_h264/1080p.m3u8
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 6 December 2026 at 4:24:33 am
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#DATE:- Sunday, 6 December 2026 at 10:14:30 am
+#EXTINF:-1 tvg-id="4251178" tvg-name="Nepal Vs Uganda" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Nepal Vs Uganda
+https://in-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251179" tvg-name="Namibia Vs Italy" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Namibia Vs Italy
+https://in-mc-vod.fancode.com/mumbai/4251179_english_hls_b2f97eedc983853_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg" group-title="sonyliv-Golf", Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796577308~acl=/*~id=58696533369051648378092377101508~hmac=f03ad83198062665dc1f55435fcaf559e01b5dfba0474177858a66ee1f7e63b8
+
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 AM 06-12-2026
+#LAST_UPDATE:11:02 AM 06-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
@@ -83,16 +98,19 @@ https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_
 
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-#DATE:- 06-12-2026 05:10
+#DATE:- 06-12-2026 10:45
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
-#EXTINF:-1 tvg-id="4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" tvg-language="English" group-title="Cricket",ENG | New South Wales Vs Western Australia
-https://in-mc-vod.fancode.com/mumbai/4249677_english_hls_b6a9f2dfa817518_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251178" tvg-name="Nepal Vs Uganda" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251178_53172_NEP_UGA_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Nepal Vs Uganda
+https://in-mc-vod.fancode.com/mumbai/4251178_english_hls_6d0e32247a56446_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251179" tvg-name="Namibia Vs Italy" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251179_53172_ITA_NAM_FC-App.png" tvg-language="English" group-title="Cricket",ENG | Namibia Vs Italy
+https://in-mc-vod.fancode.com/mumbai/4251179_english_hls_b2f97eedc983853_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 404: Not Found
 404: Not Found
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:05:32 AM 06-12-2026
+#LAST_UPDATE:11:02 AM 06-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
