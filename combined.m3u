@@ -14,119 +14,133 @@
 # Some Content May Also Be Under CC0 1.0
 # ============================================================
 #EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
-https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Sony Live",Sony SAB HD
-https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony PAL" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png" group-title="Sony Live",Sony PAL
-https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony WAH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png" group-title="Sony Live",Sony WAH
-https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony MAX" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Sony Live",Sony MAX
-https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Sony Live",Sony MAX HD
-https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony MAX 2" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png" group-title="Sony Live",Sony MAX 2
-https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png" group-title="Sony Live",Sony PIX HD
-https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="Sony Live",Sony BBC Earth HD
-https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony YAY !!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" group-title="Sony Live",Sony YAY !!
-https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Marathi !!" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png" group-title="Sony Live",Sony Marathi !!
-https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony AATH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_aath.png" group-title="Sony Live",Sony AATH
-https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sony Live",Sony Sports 1
-https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sony Live",Sony Sports 1 HD
-https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="Sony Live",Sony Sports 2
-https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 2 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_267.png" group-title="Sony Live",Sony Sports 2 HD
-https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="Sony Live",Sony Sports 3 Hindi
-https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 3 Hindi HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_276.png" group-title="Sony Live",Sony Sports 3 Hindi HD
-https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="Sony Live",Sony Sports 4 Tamil
-https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 4 Telugu" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/39_277.png" group-title="Sony Live",Sony Sports 4 Telugu
-https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/SONY-SPORTS-TEN-4-KANNADA.png" group-title="Sony Live",Sony Sports 4 Kannada
-https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="Sony Live",Sony Sports 5
-https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
-https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1796904988~acl=/*~id=74067037301101388427396120492992~hmac=2da58ceea45d0475e2f17e85ffa06c17e6272d37ea871d5deeaeca12816a3549
-#DATE:- 10-12-2026 03:44
+https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1796977191~acl=/*~id=23448569342002901445837520952698~hmac=cb47979490693216456aac4685f93f6d80e11dd53d27a48c6efd8758bed04880
+#DATE:- 11-12-2026 01:25
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
+# Join us on Telegram: https://t.me/jitendraunatti_github
+#EXTINF:-1 tvg-id="1090558787" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | AC Milan vs Sunderland AFC - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2037143/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558689" tvg-name="UEFA Conference League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179621634906142_UECL26_MD5_Brighton_vs_Monaco_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | Brighton & Hove Albion vs AS Monaco - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118865/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558791" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796226040147822_UEL_MD6_Bournemouth-vs-Viktoria-Plzen_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | AFC Bournemouth vs FC Viktoria Plzeň - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2105080/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558792" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796226946280822_UEL_MD6_Leverkusen-vs-Besiktas-JK_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | Bayer 04 Leverkusen vs Beşiktaş JK - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2094590/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558796" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796279590432143_UEL_MD6_Olympique-Lyonnais-vs-R-Union-Saint-Gilloise_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | Olympique Lyonnais vs R. Union Saint-Gilloise - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118668/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558801" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796294280365143_UEL_MD6_SL-Benfica-vs-OFI-Crete-FC_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | SL Benfica vs OFI Crete FC - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2005445/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558800" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796280787882143_UEL_MD6_Real-Sociedad-vs-SCU-Torreense_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | Real Sociedad vs SCU Torreense - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118673/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558793" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796228773827822_UEL_MD6_FC-Salzburg-vs-AC-Sparta-Praha_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | FC Salzburg vs AC Sparta Praha - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118672/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558795" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796278613946143_UEL_MD6_KKS-Lech-Poznan-vs-Ferencvarosi-TC_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | KKS Lech Poznań vs Ferencvárosi TC - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118670/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558797" tvg-name="UEFA Europa League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030607/1796280122629143_UEL_MD6_PFC-Levski-Sofia-vs-Lillestrom-SK_live_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | PFC Levs.ki Sofia vs Lillestrøm SK - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118676/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558691" tvg-name="UEFA Conference League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179621797587142_UECL26_MD5_K_Sint_Truidense_VV_vs_AFC_Ajax_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | K. Sint-Truidense VV vs AFC Ajax - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2118867/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558692" tvg-name="UEFA Conference League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622038565342_UECL26_MD5_Heart_vs_Borac_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | Heart of Midlothian FC vs FK Borac - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558698" tvg-name="UEFA Conference League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622209895742_UECL26_MD5_AGF_Aarhus_vs_FCTwente_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | AGF Aarhus vs FC Twente - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120305/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558704" tvg-name="UEFA Conference League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622235000842_UECL26_MD5_FCThun_vs_KAA_Gent_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | FC Thun vs KAA Gent - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2094588/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-id="1090558697" tvg-name="UEFA Conference League 2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030519/179622188646142_UECL26_MD5_HNK_Hajduk_Split_vs_FCNordsjaelland_landscape_thumb.jpg" tvg-language="English" group-title="Football",ENG | HNK Hajduk Split vs FC Nordsjælland - 11 Dec 2026
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120302/Footlive1012/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=20a43b434f12a1940cc086f9bdbd43b1-1796932462998
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg" group-title="sonyliv-Football", AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG] - UEFA Europa League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796981481~acl=/*~id=23376598114715555188650462226475~hmac=3c14f8f45fff9afb52f0f7818d85fb61a09056ff0d474517b19404677595aa5a
+
 cURL Error #:SSL certificate problem: unable to get local issuer certificate
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 10 December 2026 at 6:49:37 am
-#EXTINF:-1 tvg-id="4251421" tvg-name="Argentina Women Vs China Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Argentina Women Vs China Women
-https://in-mc-vod.fancode.com/mumbai/4251421_english_hls_f24ee8e63392301_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251337" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 1
-https://in-mc-vod.fancode.com/mumbai/4251337_english_hls_a88e90d7a752075_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251338" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 2
-https://in-mc-vod.fancode.com/mumbai/4251338_english_hls_2cda3c70b624295_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251421" tvg-name="Argentina Women Vs China Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-App.jpg" group-title="Hockey",Argentina Women Vs China Women
-https://in-mc-vod.fancode.com/mumbai/4251421_english_hls_f24ee8e63392301_2ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251337" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Court 1
-https://in-mc-vod.fancode.com/mumbai/4251337_english_hls_a88e90d7a752075_2ta-di_h264/1080p.m3u8
-#EXTINF:-1 tvg-id="4251338" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" group-title="Badminton",Court 2
-https://in-mc-vod.fancode.com/mumbai/4251338_english_hls_2cda3c70b624295_2ta-di_h264/1080p.m3u8
+#DATE:- Friday, 11 December 2026 at 2:29:35 am
+#EXTINF:-1 tvg-id="4249807" tvg-name="Leicester City F.c. Vs Sheffield Wednesday F.c." tvg-logo="https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Leicester City F.c. Vs Sheffield Wednesday F.c.
+https://in-mc-vod.fancode.com/mumbai/4249807_english_hls_f7f0f7a17111177_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="Tennis",ENG | World Feed
+https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249807" tvg-name="Leicester City F.c. Vs Sheffield Wednesday F.c." tvg-logo="https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_SPORTY_APP.png" group-title="Football",Leicester City F.c. Vs Sheffield Wednesday F.c.
+https://in-mc-vod.fancode.com/mumbai/4249807_english_hls_f7f0f7a17111177_1ta-di_h264/1080p.m3u8
+#EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" group-title="Tennis",World Feed
+https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/1080p.m3u8
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 10 December 2026 at 6:49:37 am
-#EXTINF:-1 tvg-id="4251421" tvg-name="Argentina Women Vs China Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Argentina Women Vs China Women
-https://in-mc-vod.fancode.com/mumbai/4251421_english_hls_f24ee8e63392301_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251337" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 1
-https://in-mc-vod.fancode.com/mumbai/4251337_english_hls_a88e90d7a752075_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251338" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 2
-https://in-mc-vod.fancode.com/mumbai/4251338_english_hls_2cda3c70b624295_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#DATE:- Friday, 11 December 2026 at 2:29:35 am
+#EXTINF:-1 tvg-id="4249807" tvg-name="Leicester City F.c. Vs Sheffield Wednesday F.c." tvg-logo="https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Leicester City F.c. Vs Sheffield Wednesday F.c.
+https://in-mc-vod.fancode.com/mumbai/4249807_english_hls_f7f0f7a17111177_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="Tennis",ENG | World Feed
+https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030597/1796215031932822_UEL_MD6_AC-Milan-vs-Sunderland_live_landscape_thumb.jpg" group-title="sonyliv-Football", AC Milan vs Sunderland AFC - 11 Dec 2026 [ENG] - UEFA Europa League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2037143/Footlive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796982087~acl=/*~id=41955195685278927734940654655769~hmac=013f8e9f0ccb06edfba46126b4282fc8a27ca3e19d013f5b92e29fce7645e941
+
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 AM 10-12-2026
+#LAST_UPDATE:03:32 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-#DATE:- 10-12-2026 07:35
+#DATE:- 11-12-2026 03:10
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
 
-#EXTINF:-1 tvg-id="4251337" tvg-name="Court 1" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 1
-https://in-mc-vod.fancode.com/mumbai/4251337_english_hls_a88e90d7a752075_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249807" tvg-name="Leicester City F.c. Vs Sheffield Wednesday F.c." tvg-logo="https://images.fancode.com/aig/match/v1795506753039/4249807_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Football",ENG | Leicester City F.c. Vs Sheffield Wednesday F.c.
+https://in-mc-vod.fancode.com/mumbai/4249807_english_hls_f7f0f7a17111177_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251338" tvg-name="Court 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Badminton",ENG | Court 2
-https://in-mc-vod.fancode.com/mumbai/4251338_english_hls_2cda3c70b624295_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251421" tvg-name="Argentina Women Vs China Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251421_53183_ARG-W_CHN-W_FC-App.jpg" tvg-language="English" group-title="Hockey",ENG | Argentina Women Vs China Women
-https://in-mc-vod.fancode.com/mumbai/4251421_english_hls_f24ee8e63392301_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251157" tvg-name="World Feed" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg" tvg-language="English" group-title="Tennis",ENG | World Feed
+https://in-mc-vod.fancode.com/mumbai/4251157_english_hls_b13a8e1f1785328_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 404: Not Found
 404: Not Found
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 AM 10-12-2026
+#LAST_UPDATE:03:32 AM 11-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/5/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Cricket",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=78ebd254e64c7c41ddc5d9f5fa0867e6:7c82995e53ee89a4f32d0ae2bcc966d9
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/preumiuess/out/v1/4b9edaf0c8ba49c9b238b86516c5f535/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
