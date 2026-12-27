@@ -1,132 +1,109 @@
 #EXTM3U
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060035-HHR 1798319772 3623992509</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
-#DATE:- 26-12-2026 23:04
-# Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060051-HHR 1798319772 350684485</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200089-BUR 1798319772 3475474390</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060059-HHR 1798319772 366158015</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+# ============================================================
+# Disclaimer
+# All Content Is Aggregated From Public Internet Sources.
+# We Do Not Host, Store, Or Own Any Media.
+# This File Is For Educational And Informational Use Only.
+# Users Are Responsible For Legal Access.
+# ============================================================
+# License
+# This File Is Released Under The MIT License.
+# Permissions: Use, Copy, Modify, Merge, Publish, Distribute, Sublicense, And Sell.
+# Conditions: Keep Copyright And Permission Notice In All Copies.
+# Limitations: No Warranty And No Liability.
+# Some Content May Also Be Under CC0 1.0
+# ============================================================
+#EXTINF:-1 tvg-name="Sony Entertainment Television HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png" group-title="Sony Live",Sony Entertainment Television HD
+https://dishmt.slivcdn.com/hls/live/2011671/SETHD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony SAB HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_SAB_HD.png" group-title="Sony Live",Sony SAB HD
+https://dishmt.slivcdn.com/hls/live/2011749/SABHD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony PAL" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pal.png" group-title="Sony Live",Sony PAL
+https://dishmt.slivcdn.com/hls/live/2011741/SonyPalSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony WAH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Wah.png" group-title="Sony Live",Sony WAH
+https://dishmt.slivcdn.com/hls/live/2011906/SonyWah/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony MAX" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_SD.png" group-title="Sony Live",Sony MAX
+https://dishmt.slivcdn.com/hls/live/2011745/SonyMaxSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony MAX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Max_HD.png" group-title="Sony Live",Sony MAX HD
+https://dishmt.slivcdn.com/hls/live/2011670/SonyMaxhd/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony MAX 2" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_MAX2.png" group-title="Sony Live",Sony MAX 2
+https://dishmt.slivcdn.com/hls/live/2011908/MAX2/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony PIX HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Pix_HD.png" group-title="Sony Live",Sony PIX HD
+https://dishmt.slivcdn.com/hls/live/2011748/PIXHD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_BBC_Earth_HD.png" group-title="Sony Live",Sony BBC Earth HD
+https://dishmt.slivcdn.com/hls/live/2011907/SonyBBCEarthHD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony YAY !!" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/12_259.png" group-title="Sony Live",Sony YAY !!
+https://dishmt.slivcdn.com/hls/live/2011746/SonyYaySD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Marathi !!" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_Marathi_SD.png" group-title="Sony Live",Sony Marathi !!
+https://dishmt.slivcdn.com/hls/live/2011740/SonyMarathi/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony AATH" tvg-logo="http://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_aath.png" group-title="Sony Live",Sony AATH
+https://dishmt.slivcdn.com/hls/live/2011641/SonyAathSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 1" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/20_262.png" group-title="Sony Live",Sony Sports 1
+https://dishmt.slivcdn.com/hls/live/2011739/TEN1SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 1 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/21_266.png" group-title="Sony Live",Sony Sports 1 HD
+https://dishmt.slivcdn.com/hls/live/2011747/TEN1HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 2" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/22_261.png" group-title="Sony Live",Sony Sports 2
+https://dishmt.slivcdn.com/hls/live/2020590/TEN2SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 2 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/23_267.png" group-title="Sony Live",Sony Sports 2 HD
+https://dishmt.slivcdn.com/hls/live/2020434/TEN2HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/24_274.png" group-title="Sony Live",Sony Sports 3 Hindi
+https://dishmt.slivcdn.com/hls/live/2020592/TEN3SD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 3 Hindi HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/25_276.png" group-title="Sony Live",Sony Sports 3 Hindi HD
+https://dishmt.slivcdn.com/hls/live/2020591/TEN3HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 4 Tamil" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/38_275.png" group-title="Sony Live",Sony Sports 4 Tamil
+https://dishmt.slivcdn.com/hls/live/2020437/ten4sd/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 4 Telugu" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/39_277.png" group-title="Sony Live",Sony Sports 4 Telugu
+https://dishmt.slivcdn.com/hls/live/2020589/ten4hd/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 4 Kannada" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/SONY-SPORTS-TEN-4-KANNADA.png" group-title="Sony Live",Sony Sports 4 Kannada
+https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 5" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/18_265.png" group-title="Sony Live",Sony Sports 5
+https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
+https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
+#DATE:- 27-12-2026 08:24
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Saturday, 26 December 2026 at 10:59:35 pm
+#EXTINF:-1 tvg-id="1090560658" tvg-name="Men's Super Smash 2026/27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg" tvg-language="English" group-title="Cricket",ENG | Auckland Aces vs Northern Brave - 27 Dec 2026 
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2712/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=e2dac05c62d1087b2891e75e96bb9c99-1798340063928
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg" group-title="sonyliv-Cricket", Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG] - Men's Super Smash 2026/27
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798385603~acl=/*~id=23077831341191916332589514597519~hmac=afd43c8882dd21b37087b0ea8ecbd05b24f7c0e6523e1b0251ba3cc162bbab23
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200088-BUR 1798319772 3809703117</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+cURL Error #:Could not resolve host: www.fancode.com
+# Written and Directed by ✨ D O C T O R - S T R A N G E ✨
+# Join us on Telegram: https://t.me/jitendraunatti_github
+#DATE:- Sunday, 27 December 2026 at 4:24:37 am
+#EXTINF:-1 tvg-id="4250961" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="Cricket",ENG | Australia Vs New Zealand
+https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251687" tvg-name="Citizens Bank Vs Acme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg" group-title="Cricket",Citizens Bank Vs Acme
+https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8
+# Written and Directed by ✨ D O C T O R - S T R A N G E ✨
+# Join us on Telegram: https://t.me/jitendraunatti_github
+#DATE:- Sunday, 27 December 2026 at 4:24:37 am
+#EXTINF:-1 tvg-id="4250961" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="Cricket",ENG | Australia Vs New Zealand
+https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031469/1798206878860934_super_smash_AucklandAces_v_NorthernBrave_landscape_thumb.jpg" group-title="sonyliv-Cricket", Auckland Aces vs Northern Brave - 27 Dec 2026  [ENG] - Men's Super Smash 2026/27
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798386209~acl=/*~id=02182925500450098632364941793672~hmac=b9f102288fd7e85f91fc615d58275e16e489a7da42c0cb9dedcc4c0b6f293367
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-hhr-khhr2060036-HHR 1798319772 1623503897</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#PLAYLIST:Willow Cricket Event Info
+#LAST_UPDATE:12:32 AM 27-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-#DATE:- 27-12-2026 02:45
+#DATE:- 27-12-2026 09:15
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-404: Not Found
-404: Not Found
 
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200126-BUR 1798319773 3573143529</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#EXTINF:-1 tvg-id="4250961" tvg-name="Australia Vs New Zealand" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="Cricket",ENG | Australia Vs New Zealand
+https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d072153_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+404: Not Found
+404: Not Found
+#PLAYLIST:Willow Cricket Event Info
+#LAST_UPDATE:12:32 AM 27-12-2026
+#TELEGRAM:https://t.me/livesportsplay
+#OWNER:Md Sohanur Rahman Hady
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+
