@@ -59,37 +59,31 @@ https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=17981
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
 https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
-#DATE:- 01-01-2027 11:24
+#DATE:- 02-01-2027 04:04
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#EXTINF:-1 tvg-id="1090561235" tvg-name="United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" tvg-language="English" group-title="Tennis",ENG | Day 1 - 1 Jan 2027
-https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/Tennis_U0101/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=270f08bbfb92f18997214946c9624e8e-1798782863298
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="sonyliv-Tennis", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798855577~acl=/*~id=24639165723068602786670440753982~hmac=868eb73cda524ce0f9f08816891fba6f211396ee9889682aa7b990907aeea775
+#EXTINF:-1 tvg-id="1090561236" tvg-name="United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" tvg-language="English" group-title="Tennis",ENG | Day 2 - 2 Jan 2027
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Tennis_U0101/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=c697fcefa75de692f06443370e9b29e9-1798842862952
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" group-title="sonyliv-Tennis", Day 2 - 2 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798887659~acl=/*~id=04514682713185564091302234642477~hmac=fbe45a7df8532c09bffc4fe2fa87d73c93d01820e2206414eff51a50ebd1fd08
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798282704103871_SuperSmash_Womens_Wellington_Blaze_vs_Otago_Sparks_landscape_thumb.jpg" group-title="sonyliv-Cricket", Wellington Blaze vs Otago Sparks - 2 Jan 2027  [ENG] - Women's Super Smash 2026/27
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798887659~acl=/*~id=04514682713185564091302234642477~hmac=fbe45a7df8532c09bffc4fe2fa87d73c93d01820e2206414eff51a50ebd1fd08
 
 cURL Error #:Could not resolve host: www.fancode.com
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Friday, 1 January 2027 at 7:24:37 pm
-#EXTINF:-1 tvg-id="4251699" tvg-name="Seven Rings Vs Blue Star" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Seven Rings Vs Blue Star
-https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4250035" tvg-name="Millwall F.c. Vs Wolverhampton Wanderers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Millwall F.c. Vs Wolverhampton Wanderers F.c.
-https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251008" tvg-name="Neom Sc Vs Al Ahli Saudi Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-App_1795077050676.png" tvg-language="English" group-title="Football",ENG | Neom Sc Vs Al Ahli Saudi Fc
-https://in-mc-vod.fancode.com/mumbai/4251008_english_hls_d865afcceb15879_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+# Last Checked: Saturday, 2 January 2027 at 1:14:29 am
 #EXTINF:-1 tvg-id="4251687" tvg-name="Citizens Bank Vs Acme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg" group-title="Cricket",Citizens Bank Vs Acme
 https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Friday, 1 January 2027 at 7:24:37 pm
-#EXTINF:-1 tvg-id="4251699" tvg-name="Seven Rings Vs Blue Star" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Seven Rings Vs Blue Star
-https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4250035" tvg-name="Millwall F.c. Vs Wolverhampton Wanderers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Millwall F.c. Vs Wolverhampton Wanderers F.c.
-https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-id="4251008" tvg-name="Neom Sc Vs Al Ahli Saudi Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-App_1795077050676.png" tvg-language="English" group-title="Football",ENG | Neom Sc Vs Al Ahli Saudi Fc
-https://in-mc-vod.fancode.com/mumbai/4251008_english_hls_d865afcceb15879_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="sonyliv-Tennis", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798856182~acl=/*~id=26478292349796064089284697043627~hmac=e7398361815f07750d5443bdc9bc59042c743e828e1092932b2a4f336ed1cd77
+# Last Checked: Saturday, 2 January 2027 at 1:14:29 am
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031651/1798707272905385_United_Cup_Italy-vs-Denmark_Day2_Day-Session_live_landscape_thumb.jpg" group-title="sonyliv-Tennis", Day 2 - 2 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798887659~acl=/*~id=04514682713185564091302234642477~hmac=fbe45a7df8532c09bffc4fe2fa87d73c93d01820e2206414eff51a50ebd1fd08
+
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031486/1798282704103871_SuperSmash_Womens_Wellington_Blaze_vs_Otago_Sparks_landscape_thumb.jpg" group-title="sonyliv-Cricket", Wellington Blaze vs Otago Sparks - 2 Jan 2027  [ENG] - Women's Super Smash 2026/27
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798887659~acl=/*~id=04514682713185564091302234642477~hmac=fbe45a7df8532c09bffc4fe2fa87d73c93d01820e2206414eff51a50ebd1fd08
 
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:06:49 PM 29-12-2026
@@ -100,18 +94,9 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh
 
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-#DATE:- 01-01-2027 19:45
+#DATE:- 02-01-2027 04:35
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
-
-#EXTINF:-1 tvg-id="4250035" tvg-name="Millwall F.c. Vs Wolverhampton Wanderers F.c." tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250035_52993_MLW_WOL_fc-web.jpg" tvg-language="English" group-title="Football",ENG | Millwall F.c. Vs Wolverhampton Wanderers F.c.
-https://in-mc-vod.fancode.com/mumbai/4250035_english_hls_3670996e4549042_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251008" tvg-name="Neom Sc Vs Al Ahli Saudi Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251008_53025_NEOM_AAS_FC-App_1795077050676.png" tvg-language="English" group-title="Football",ENG | Neom Sc Vs Al Ahli Saudi Fc
-https://in-mc-vod.fancode.com/mumbai/4251008_english_hls_d865afcceb15879_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251699" tvg-name="Seven Rings Vs Blue Star" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251699_53196_SER_BLS_fc-App.jpg" tvg-language="English" group-title="Cricket",ENG | Seven Rings Vs Blue Star
-https://in-mc-vod.fancode.com/mumbai/4251699_english_hls_f28c40c86c68721_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 404: Not Found
 404: Not Found
 #PLAYLIST:Willow Cricket Event Info
