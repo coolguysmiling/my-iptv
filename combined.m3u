@@ -59,17 +59,32 @@ https://dishmt.slivcdn.com/hls/live/2020589-b/ten4hd/master.m3u8?hdnea=exp=17981
 https://dishmt.slivcdn.com/hls/live/2020594/SONYSIXSD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
 #EXTINF:-1 tvg-name="Sony Sports 5 HD" tvg-logo="https://d2ljy97uzhlwv2.cloudfront.net/sonypicturesnetworksindia/logo/19_270.png" group-title="Sony Live",Sony Sports 5 HD
 https://dishmt.slivcdn.com/hls/live/2020593/TEN5HD/master.m3u8?hdnea=exp=1798171660~acl=/*~id=21067144973971638938852106306929~hmac=fd8f2a63942fabf91f600454831a09d45c68543bf01ff56343a8895a56b9b689
-#DATE:- 31-12-2026 23:22
+#DATE:- 01-01-2027 06:44
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
+# Join us on Telegram: https://t.me/jitendraunatti_github
+#EXTINF:-1 tvg-id="1090561235" tvg-name="United Cup 2027" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" tvg-language="English" group-title="Tennis",ENG | Day 1 - 1 Jan 2027
+https://sonymtmnew-akamaized.pages.dev/hls/live/2120299/Tennis_U0101/ENG/master.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0&Referer=https://www.sonyliv.com/&Origin=https://www.sonyliv.com&x-playback-session-id=0fda09f04fa43cb5b372585acc3f1a7c-1798766063289
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="sonyliv-Tennis", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798821644~acl=/*~id=45854300663845368207531109529063~hmac=91590dd97128691aeb549549deaa786d2bc3cab3a2470af227c9229efb8d8d03
+
 cURL Error #:Could not resolve host: www.fancode.com
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Friday, 1 January 2027 at 1:02:35 am
+#DATE:- Friday, 1 January 2027 at 9:24:32 am
+#EXTINF:-1 tvg-id="4249887" tvg-name="Auckland Vs Adelaide United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg" tvg-language="English" group-title="Football",ENG | Auckland Vs Adelaide United
+https://in-mc-vod.fancode.com/mumbai/4249887_english_hls_9142bd609c4107_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 #EXTINF:-1 tvg-id="4251687" tvg-name="Citizens Bank Vs Acme" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251687_53196_ACM_CIB_fc-App.jpg" group-title="Cricket",Citizens Bank Vs Acme
 https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/1080p.m3u8
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Friday, 1 January 2027 at 1:02:35 am
+#DATE:- Friday, 1 January 2027 at 10:24:34 am
+#EXTINF:-1 tvg-id="4251285" tvg-name="Sydney Sixers Vs Melbourne Renegades" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251285_53175_REN_SIX_fc-app_1797426126823.jpg" tvg-language="English" group-title="Cricket",ENG | Sydney Sixers Vs Melbourne Renegades
+https://in-mc-vod.fancode.com/mumbai/4251285_english_hls_f7bcc6aca390044_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249887" tvg-name="Auckland Vs Adelaide United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg" tvg-language="English" group-title="Football",ENG | Auckland Vs Adelaide United
+https://in-mc-vod.fancode.com/mumbai/4249887_english_hls_9142bd609c4107_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="sonyliv-Tennis", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798822252~acl=/*~id=12420525384345073745190717609207~hmac=3dc3998a93bfa9fbe3093bc25a867554567fea3e748c591b18c1e9c383ad02bd
+
 #PLAYLIST:Willow Cricket Event Info
 #LAST_UPDATE:06:49 PM 29-12-2026
 #TELEGRAM:https://t.me/livesportsplay
@@ -79,9 +94,12 @@ https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_
 
 #DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-#DATE:- 01-01-2027 04:30
+#DATE:- 01-01-2027 10:20
 # Written and Directed by ✨sayan ✨
 # Join us on Telegram: t.me/sportlink10
+
+#EXTINF:-1 tvg-id="4249887" tvg-name="Auckland Vs Adelaide United" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg" tvg-language="English" group-title="Football",ENG | Auckland Vs Adelaide United
+https://in-mc-vod.fancode.com/mumbai/4249887_english_hls_9142bd609c4107_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 404: Not Found
 404: Not Found
 #PLAYLIST:Willow Cricket Event Info
